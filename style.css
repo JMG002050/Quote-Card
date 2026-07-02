@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lexend", sans-serif;
+  color: white;
+  background-color: rgb(50, 97, 61);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  margin: 0 auto;
+  padding-top: 3rem;
+}
+
+label {
+  margin: 1.3rem 0;
+  font-size: 1rem;
+}
+
+select, button, section {
+  width: 40%;
+  font-size: 0.85rem;
+}
+
+select {
+  padding: 0.40rem;
+}
+
+button {
+  margin: 1rem 0;
+  padding: 0.40rem;
+  border-color: aliceblue;
+}
