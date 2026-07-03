@@ -14,17 +14,24 @@
   <main>
     <h1>Get a free quote for your lawn!</h1>
     
-    <label for="">Select your lawn size</label> 
-    <select name="service" id="service">
+    <label for="size">Select your lawn size</label> 
+    <select name="yard" id="size">
       <option value="">-- Select a service --</option>
       <option value="small">Small Yard</option>
       <option value="medium">Medium Yard</option>
       <option value="large">Large Yard</option>
     </select>
+
+    <label for="overgrown">Is your lawn overgrown?</label> 
+    <select name="overgrown" id="overgrown">
+      <option value="">--Select an option--</option>
+      <option value="yes">Yes</option>
+      <option value="no">No</option>
+    </select>  
     
-    <button>Get my quote</button>
+    <button class="quote-btn">Get my quote</button>
     <!-- For result -->
-    <section></section> 
+    <section class="quote"></section> 
 
   </main>
 

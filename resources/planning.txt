@@ -1,0 +1,24 @@
+/*
+INPUT: 
+what data do i have?
+3 different yard sizes, which will have
+a different price
+
+user must select one for quote
+
+OUTPUT:
+what do i need to return/show/change?
+we need to return the cost depending on 
+the yard size
+
+PROCESS:
+what steps get me from input to output?
+listen for option being selected
+return value
+
+EDGE CASES:
+what could go wrong?
+the user simply clicks on the button but
+hasn't selected an option, we can alert
+the user an option must be selected
+*/ 
