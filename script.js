@@ -6,7 +6,6 @@ const quote = document.querySelector(".quote");
 
 // Listen for button click
 quoteBtn.addEventListener("click", () => {
-
   let cost = 0;
   // Edge case: nothing selected
   if (yardSize.value === "") {
@@ -26,8 +25,8 @@ quoteBtn.addEventListener("click", () => {
   // Is the lawn overgrown?
   if (isOvergrown.value === "yes") {
     cost += 20;
-  } 
-  // Display final quote (only once)    
+  }
+  // Display final quote (only once)
   quote.textContent = `Your quote is $${cost}`;
   // Show the result
   quote.classList.add("show-quote");
